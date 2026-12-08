@@ -106,5 +106,7 @@ notificacao.innerHTML = "<strong>URGENTE:</strong> Manutenção hoje às 22h."
    ========================================================================== */
 
 // Escreva o código do Bloco 4 abaixo:
-
+const avatar = document.querySelector ("#avatar-usuario")
+const srcAtual = avatar.getAttribute("src")
+console.log("Endereço atual do atributo src :" + srcAtual)
 
